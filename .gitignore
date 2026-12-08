@@ -1,0 +1,7 @@
+# Entorno virtual (cada quien crea el suyo, pesa mucho)
+venv/
+__pycache__/
+
+# Se generan al entrenar
+modelo_rostros.keras
+etiquetas.json
